@@ -4926,6 +4926,29 @@
       "videoList": [
         {
           "player": "youtube",
+          "id": "KzzwCVfR0tI",
+          "title": "Gobernanza de la IA en WordPress   lo que estamos pasando por alto",
+          "pubDate": 1796377568000,
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/KzzwCVfR0tI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/KzzwCVfR0tI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/KzzwCVfR0tI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          }
+        },
+        {
+          "player": "youtube",
           "id": "4MGPMtyVPpM",
           "title": "Levanta c4br0n que la vida sigue",
           "pubDate": 1794342706000,
